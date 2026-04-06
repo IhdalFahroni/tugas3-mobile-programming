@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Student Registration</string>
+    <string name="prompt_study_program">Select Study Program</string>
+
+    <string-array name="study_programs">
+        <item>Informatics Engineering</item>
+        <item>Information Systems</item>
+        <item>Computer Science</item>
+    </string-array>
+
+    <string name="profile_name">Name: %1$s</string>
+    <string name="profile_nim">NIM: %1$s</string>
+    <string name="profile_program">Program: %1$s</string>
+    <string name="profile_gender">Gender: %1$s</string>
+    <string name="profile_hobbies">Hobbies: %1$s</string>
+    <string name="hobbies_none">None</string>
+
+    <string name="welcome_text">Welcome,</string>
+    <string name="register_title">Register Your Data</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="nim_hint">Student ID (NIM)</string>
+    <string name="study_program_label">Study Program</string>
+    <string name="gender_label">Gender</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="hobbies_label">Hobbies</string>
+    <string name="hobby_reading">Reading</string>
+    <string name="hobby_coding">Coding</string>
+    <string name="hobby_gaming">Gaming</string>
+    <string name="btn_show_profile">Show Profile</string>
+    <string name="profile_title">Student Profile</string>
+    <string name="profile_image_desc">Profile Avatar</string>
+</resources>
